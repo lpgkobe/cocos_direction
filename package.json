@@ -1,0 +1,10 @@
+{
+  "name": "NewProject",
+  "uuid": "f7e86b21-9eff-4992-b9f8-3c0db347b1c7",
+  "creator": {
+    "version": "3.8.5"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}
